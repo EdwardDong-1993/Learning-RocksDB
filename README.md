@@ -4,7 +4,7 @@
 
 - **`notes/`**：学习笔记（连载中），从 LSM-Tree 的动机一路讲到 RocksDB 的源码与调优
 - **`labs/`**：每章配套的动手实验——**亲手实现 RocksDB 的每个部件**（跳表、WAL、SST、Compaction……），再回头对照工业实现看差距
-- **`appendix/`**：附录，相关内容的扩展与深入，正文受篇幅所限点到为止的内容将在这里展开
+- **`appendix/`**：附录——与 RocksDB 无关的扩展与深入（C++ 语言、操作系统、工具链等），正文受篇幅所限点到为止的内容在这里展开
 
 约定：每个 lab 目录**自包含**（含自己的 CMakeLists），且包含截至该章的全部代码——后面的实验在前面实验的基础上演进，想跟做某一章，clone 后直接进对应目录即可，无需回溯。
 
@@ -24,7 +24,7 @@
 - [x] ch03 RAII（`FdGuard`：手写 fd 版 `unique_ptr`）
 - [x] ch04 线程池（mutex + condition_variable + atomic）
 - [x] ch05 WAL 实验（CRC 校验 + 断电撕裂恢复）
-- [ ] ch06 跳表（MemTable 骨架）
+- [x] ch06 跳表（MemTable 骨架，实测层数严格减半）
 - [ ] ch07 Arena 内存池
 - [ ] ch08~10 WAL 接入引擎 / 门面 API / 列族
 - [ ] ch11~16 SST 落盘全家桶（格式 / Block / 布隆 / Manifest / Flush）
