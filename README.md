@@ -25,8 +25,9 @@
 - [x] ch04 线程池（mutex + condition_variable + atomic）
 - [x] ch05 WAL 实验（CRC 校验 + 断电撕裂恢复）
 - [x] ch06 跳表（MemTable 骨架，实测层数严格减半）
-- [ ] ch07 Arena 内存池
-- [ ] ch08~10 WAL 接入引擎 / 门面 API / 列族
+- [x] ch07 Arena 内存池（分配快 2.8 倍、整池释放快 143 倍）
+- [x] ch08 组装引擎（seq + entry 编码 + 崩溃恢复闭环）
+- [ ] ch09~10 门面 API / 列族
 - [ ] ch11~16 SST 落盘全家桶（格式 / Block / 布隆 / Manifest / Flush）
 - [ ] ch17~21 Compaction 与读放大治理
 - [ ] ch22~26 对齐 RocksDB 源码 + 调优
